@@ -1,0 +1,8 @@
+{
+  "name": "Warung Listrik Bustomi",
+  "description": "Aplikasi kasir (POS) offline untuk toko kelontong \u0026 warung: daftar produk \u0026 stok, keranjang, harga grosir, diskon otomatis, validasi pembayaran, kembalian, kasbon, riwayat transaksi, dan struk thermal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
